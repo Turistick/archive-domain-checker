@@ -1,0 +1,11 @@
+*
+!*/
+!/.gitignore
+!/README.md
+!/CONTRIBUTING.md
+!/LICENSE
+!/pyproject.toml
+!/src/archive_domain_checker/*.py
+!/tests/test_*.py
+!/.github/workflows/tests.yml
+!/examples/sample.html

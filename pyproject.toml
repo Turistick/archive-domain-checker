@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vandilabs-archive-domain-checker"
+version = "1.5.0"
+description = "Sample archived pages and distinguish URL hints from page evidence"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["requests>=2.32.4,<3", "beautifulsoup4>=4.12,<5", "langdetect==1.0.9"]
+
+[project.scripts]
+archive-check = "archive_domain_checker.cli:main"
